@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Batalla</title>
+    <link rel="stylesheet" href="pokemonproyecto.css">
+</head>
+<body>
+
+    <div id="pantalla-batalla">
+        <div id="area-oponente" class="pokemon-area">
+            <div class="info-box opponent-info-box">
+                <span id="nombre-oponente" class="pokemon-name">RATTATA</span>
+                <div class="health-bar-container">
+                    <div id="barra-vida-oponente" class="health-bar-fill" style="width: 100%;"></div>
+                </div>
+            </div>
+            <img id="imagen-oponente" class="pokemon-image opponent-pos" src="images/enemigos/rattata.gif" alt="Pokémon Oponente - Rattata">
+        </div>
+
+        <div id="area-jugador" class="pokemon-area">
+            <img id="imagen-jugador" class="pokemon-image player-pos" src="images/mispokemons/squirtle.gif" alt="Pokémon Jugador - Squirtle">
+            <div class="info-box player-info-box">
+                <span id="nombre-jugador" class="pokemon-name">SQUIRTLE</span>
+                <div class="health-bar-container">
+                    <div id="barra-vida-jugador" class="health-bar-fill" style="width: 100%;"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="lista-pokemons" class="hidden">
+            <h2>Elige un Pokémon</h2>
+            <div class="pokemon-option active" data-pokemon-name="Squirtle">Squirtle</div>
+            <div class="pokemon-option" data-pokemon-name="Charmander">Charmander</div>
+            <div class="pokemon-option" data-pokemon-name="Bulbasaur">Bulbasaur</div>
+            <button id="cerrar-lista-btn">CERRAR</button>
+        </div>
+        
+    </div>
+
+    <div id="panel-controles">
+        <div id="caja-mensaje"></div>
+        
+        <div id="menu-acciones">
+            
+            <button class="action-btn" id="boton-luchar">
+                <img src="images/iconos/lucha.png" alt="LUCHAR">
+            </button>
+            
+            <button class="action-btn" id="boton-mochila">
+                <img src="images/iconos/mochila.png" alt="MOCHILA">
+            </button>
+            
+            <button id="boton-cambiar-pokemon" class="action-btn">
+                <img src="images/iconos/pokemon.png" alt="POKÉMON">
+            </button>
+            
+            <button class="action-btn" id="boton-huir">
+                <img src="images/iconos/huir.png" alt="HUIR">
+            </button>
+        </div>
+    </div>
+
+    <script src="pokemonproyecto.js"></script>
+</body>
+</html>
+
